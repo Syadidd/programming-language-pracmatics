@@ -4,8 +4,8 @@ PROYEK DOMAIN-SPECIFIC LANGUAGE (DSL)
 - Nama DSL: Rust Code Formatting Validator DSL
 - Nama Kelompok: 13
 - Anggota Kelompok:
-  1 Fidella Rafida Ariani_251524100
-  2 Syadida Tsaqifa Nada_251524123
+  1. Fidella Rafida Ariani_251524100
+  2. Syadida Tsaqifa Nada_251524123
 - Kelas: 2D
 - Topik DSL: Validasi format kode Rust (indentasi, panjang baris, penggunaan whitespace)
 
